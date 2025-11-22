@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Master - Train Your Typing Skills</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Typing Master</h1>
+            <p>Train your typing skills with different levels and games!</p>
+        </header>
+        
+        <div id="main-menu" class="menu">
+            <h2>Select Your Level</h2>
+            <div class="level-buttons">
+                <button class="level-btn" data-level="beginner">Beginner</button>
+                <button class="level-btn" data-level="intermediate">Intermediate</button>
+                <button class="level-btn" data-level="advanced">Advanced</button>
+                <button class="level-btn" data-level="game">Kids Game Mode</button>
+            </div>
+        </div>
+        
+        <div id="typing-area" class="hidden">
+            <div class="stats">
+                <div class="stat-box">
+                    <span class="stat-label">WPM:</span>
+                    <span id="wpm">0</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-label">Accuracy:</span>
+                    <span id="accuracy">100%</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-label">Time:</span>
+                    <span id="timer">0s</span>
+                </div>
+            </div>
+            
+            <div id="text-display">
+                <p id="target-text"></p>
+                <input type="text" id="user-input" autocomplete="off" autofocus>
+            </div>
+            
+            <div id="feedback"></div>
+            
+            <button id="restart-btn" class="hidden">Restart</button>
+            <button id="back-btn">Back to Menu</button>
+        </div>
+        
+        <div id="game-area" class="hidden">
+            <div id="game-canvas-container">
+                <canvas id="game-canvas" width="800" height="400"></canvas>
+            </div>
+            <div id="game-instructions">
+                Press the highlighted keys to move the character and avoid obstacles!
+            </div>
+            <button id="start-game-btn">Start Game</button>
+            <button id="back-game-btn">Back to Menu</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
